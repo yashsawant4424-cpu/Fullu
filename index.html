@@ -1,0 +1,206 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width,initial-scale=1" />
+<title>Happy Birthday Shonaaaa 💗✨</title>
+<style>
+  :root{--bg1:#fff6fb;--bg2:#fff0f7;--accent:#ff6fa3;--accent2:#ff9ac2;--text:#2b2b2b}
+  html,body{height:100%;margin:0;font-family: -apple-system,BlinkMacSystemFont,'Segoe UI',Roboto,'Helvetica Neue',Arial; background:linear-gradient(180deg,var(--bg1),var(--bg2)); color:var(--text);}
+  *{box-sizing:border-box}
+  nav{position:fixed;right:18px;top:18px;background:rgba(255,255,255,0.7);backdrop-filter:blur(6px);padding:8px 12px;border-radius:999px;box-shadow:0 8px 30px rgba(0,0,0,0.08);z-index:40;}
+  nav a{margin:0 8px;color:var(--accent);text-decoration:none;font-weight:700;font-size:0.95rem;}
+  header{padding:80px 20px 30px;text-align:center;position:relative;z-index:20;}
+  h1{margin:0;font-size:3rem;line-height:1.03;font-weight:800;letter-spacing:0.2px;font-family: 'Georgia', serif; color:#3a2030;}
+  h1 span{color:var(--accent);text-shadow:0 6px 30px rgba(255,111,160,0.12);}
+  .subtitle{color:#8b6b89;margin-top:10px;font-weight:600;}
+  main{max-width:1000px;margin:26px auto;padding:20px;position:relative;z-index:20;}
+  section{padding:36px 0;border-radius:16px;}
+  .card{background:linear-gradient(180deg, rgba(255,255,255,0.85), rgba(255,250,251,0.85));padding:22px;border-radius:16px;box-shadow:0 20px 40px rgba(118,63,93,0.08);}
+  .gallery{display:grid;grid-template-columns:repeat(3,1fr);gap:18px;align-items:center;}
+  .photo{overflow:hidden;border-radius:14px;position:relative;transition:transform .45s cubic-bezier(.2,.9,.3,1);box-shadow:0 18px 40px rgba(0,0,0,0.08);}
+  .photo img{width:100%;height:100%;object-fit:cover;display:block;transform:scale(1);transition:transform .9s ease;}
+  .photo:hover{transform:translateY(-6px);}
+  .photo:hover img{transform:scale(1.06);}
+  .message-wrap{display:flex;gap:20px;align-items:center;flex-direction:column;}
+  .message-text{max-width:780px;font-size:1.05rem;line-height:1.6;color:#48333f;padding:16px;border-radius:12px;background:linear-gradient(180deg, rgba(255,255,255,0.6), rgba(255,245,248,0.6));box-shadow:inset 0 1px 0 rgba(255,255,255,0.6);} 
+  .controls{margin-top:12px;}
+  .btn{display:inline-block;padding:10px 16px;border-radius:12px;background:linear-gradient(90deg,var(--accent),var(--accent2));color:white;text-decoration:none;font-weight:800;cursor:pointer;border:none;box-shadow:0 12px 30px rgba(255,111,160,0.18);font-size:0.95rem;}
+  .btn.secondary{background:#f1f1f1;color:#6b5a6b;box-shadow:none;border:1px solid rgba(0,0,0,0.04);}
+  .center{text-align:center;}
+  footer{text-align:center;padding:28px;color:#7b6b7b;}
+
+  /* Floating glowing hearts */
+  .hearts{pointer-events:none;position:fixed;left:0;top:0;right:0;bottom:0;overflow:hidden;z-index:10;}
+  .heart{position:absolute;width:36px;height:36px;transform:rotate(45deg);background:var(--accent);border-radius:6px 6px 0 0;box-shadow:0 6px 24px rgba(255,120,170,0.35), 0 0 40px rgba(255,140,180,0.12);opacity:0.95;}
+  .heart:before,.heart:after{content:"";position:absolute;width:36px;height:36px;background:var(--accent);border-radius:50%;}
+  .heart:before{top:-18px;left:0;}
+  .heart:after{left:-18px;top:0;} 
+
+  /* Responsive */
+  @media (max-width:900px){ .gallery{grid-template-columns:repeat(2,1fr);} h1{font-size:2.2rem;} }
+  @media (max-width:600px){ .gallery{grid-template-columns:1fr;} nav{right:12px;top:12px;} .photo{border-radius:12px;} h1{font-size:1.6rem;} }
+</style>
+</head>
+<body>
+<nav><a href="#home">Home</a><a href="#memories">Memories</a><a href="#message">My Message</a><a href="#surprise">Surprise</a></nav>
+
+<div class="hearts" id="hearts"></div>
+
+<header id="home">
+  <h1>Happy Birthday, <span>Shonaaaa</span> 💗✨</h1>
+  <div class="subtitle">A curated little world of love — made by Yash</div>
+</header>
+
+<main>
+  <section id="memories" class="card" aria-labelledby="memories">
+    <h2 style="margin-top:0;">Our Memories</h2>
+    <div class="gallery" aria-live="polite">
+      <div class="photo"><img src="photo1.jpeg" alt="Photo 1"></div>
+      <div class="photo"><img src="photo2.jpeg" alt="Photo 2"></div>
+      <div class="photo"><img src="photo3.jpeg" alt="Photo 3"></div>
+    </div>
+  </section>
+
+  <section id="message" style="margin-top:18px;">
+    <div class="card message-wrap">
+      <h2 style="margin:0;">My Message for You</h2>
+      <div class="message-text" role="article" aria-label="Message">
+        My dearest Shonaaaa 💗✨,<br><br>Happy Birthday to the one who fills every corner of my heart with light. Every smile of yours feels like home; every laugh, a song I never want to stop hearing. Today I celebrate you — your warmth, your beauty, your kindness, and every tiny thing that makes you, you. Thank you for being mine. I love you beyond words.<br>Always and forever,<br>Yash<br>
+      </div>
+      <div class="controls center">
+        <button id="playBtn" class="btn">Play Soft Music</button>
+        <button id="stopBtn" class="btn secondary" style="margin-left:10px;">Stop</button>
+      </div>
+    </div>
+  </section>
+
+  <section id="surprise" style="margin-top:18px;">
+    <div class="card center">
+      <h2 style="margin:0;">Surprise ✨</h2>
+      <p style="color:#6b5363;">Click to fill the page with glowing hearts — a little shower of love, just for you.</p>
+      <div style="margin-top:12px;">
+        <button id="heartBtn" class="btn">Shower Hearts 💗</button>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer>Made with all my love — Happy Birthday, Shonaaaa 💗✨</footer>
+
+<script>
+// Glowing heart generator with nicer motion
+const heartsRoot = document.getElementById('hearts');
+function spawnGlowingHeart(xPos=null, delay=0) {
+  setTimeout(function(){
+    const el = document.createElement('div');
+    el.className = 'heart';
+    const size = Math.random()*28 + 26;
+    el.style.width = size + 'px';
+    el.style.height = size + 'px';
+    el.style.left = (xPos===null ? (10 + Math.random()*80) : xPos) + '%';
+    el.style.top = (100 + Math.random()*10) + '%';
+    el.style.opacity = 0.0;
+    el.style.transform = 'rotate(' + (Math.random()*60 - 30) + 'deg) scale(0.9)';
+    heartsRoot.appendChild(el);
+    // animate
+    requestAnimationFrame(function(){
+      el.style.transition = 'transform 6.5s cubic-bezier(.1,.8,.2,1), top 6.5s linear, opacity 6s linear, left 6.5s ease-in-out';
+      el.style.top = (-10 - Math.random()*6) + '%';
+      el.style.left = (parseFloat(el.style.left) + (Math.random()*14-7)) + '%';
+      el.style.opacity = (0.9 - Math.random()*0.25);
+      el.style.transform = 'rotate(0deg) scale(1.05)';
+    });
+    // fade and remove
+    setTimeout(function(){
+      el.style.opacity = 0.02;
+      setTimeout(function(){ el.remove(); }, 1200);
+    }, 6200);
+  }, delay);
+}
+
+// gentle continuous flow
+let heartFlow = setInterval(function(){ spawnGlowingHeart(); }, 900);
+
+// click shower
+document.getElementById('heartBtn').addEventListener('click', function(){
+  for (let i=0;i<20;i++){
+    spawnGlowingHeart(20 + Math.random()*60, i*80);
+  }
+  var btn = document.getElementById('heartBtn');
+  btn.innerText = 'Sent! 💗';
+  setTimeout(function(){ btn.innerText = 'Shower Hearts 💗'; }, 1800);
+});
+
+// allow clicking anywhere to shoot a burst (optional)
+document.body.addEventListener('click', function(e){
+  if (e.target.closest('button')||e.target.closest('nav')) return;
+  const pct = (e.clientX / window.innerWidth) * 100;
+  for (let i=0;i<10;i++) spawnGlowingHeart(pct, i*60);
+});
+
+// Soft music with WebAudio (starts on user gesture)
+let audioCtx, master, isPlaying=false, intervalId;
+
+function startMusic(){
+  if (isPlaying) return;
+  audioCtx = new (window.AudioContext || window.webkitAudioContext)();
+  master = audioCtx.createGain();
+  master.gain.value = 0.12;
+  master.connect(audioCtx.destination);
+
+  const pad1 = audioCtx.createOscillator(); pad1.type='sine'; pad1.frequency.value = 220;
+  const pad2 = audioCtx.createOscillator(); pad2.type='sine'; pad2.frequency.value = 220 * 1.003;
+  const padGain = audioCtx.createGain(); padGain.gain.value=0.0;
+  const filter = audioCtx.createBiquadFilter(); filter.type='lowpass'; filter.frequency.value=900;
+  pad1.connect(padGain); pad2.connect(padGain);
+  padGain.connect(filter); filter.connect(master);
+  pad1.start(); pad2.start();
+  padGain.gain.linearRampToValueAtTime(0.07, audioCtx.currentTime + 2);
+
+  const notes = [440,392,349.23,330];
+  let idx=0;
+  intervalId = setInterval(function(){
+    const env = audioCtx.createGain(); env.gain.value=0.0001;
+    const osc = audioCtx.createOscillator(); osc.type='triangle';
+    osc.frequency.value = notes[idx%notes.length];
+    const amp = audioCtx.createGain(); amp.gain.value = 0.0;
+    osc.connect(amp); amp.connect(master);
+    const now = audioCtx.currentTime;
+    amp.gain.setValueAtTime(0.0001, now);
+    amp.gain.linearRampToValueAtTime(0.09, now+0.02);
+    amp.gain.exponentialRampToValueAtTime(0.0001, now+1.25);
+    osc.start(); osc.stop(now+1.3);
+    idx++;
+  }, 950);
+
+  isPlaying=true;
+}
+
+function stopMusic(){
+  if (!isPlaying) return;
+  clearInterval(intervalId);
+  try{ audioCtx.close(); }catch(e){}
+  isPlaying=false;
+}
+
+document.getElementById('playBtn').addEventListener('click', function(){
+  startMusic();
+  document.getElementById('playBtn').innerText = 'Music Playing...';
+});
+document.getElementById('stopBtn').addEventListener('click', function(){
+  stopMusic();
+  document.getElementById('playBtn').innerText = 'Play Soft Music';
+});
+
+// smooth nav
+document.querySelectorAll('nav a').forEach(function(a){
+  a.addEventListener('click',function(e){
+    e.preventDefault();
+    document.querySelector(a.getAttribute('href')).scrollIntoView({behavior:'smooth', block:'start'});
+  });
+});
+
+</script>
+</body>
+</html>
